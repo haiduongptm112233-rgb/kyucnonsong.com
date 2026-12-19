@@ -1,0 +1,211 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FAF7F2;
+    color: #231E1A;
+    scroll-padding-top: 4.5rem;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+}
+
+.drop-cap::first-letter {
+  font-family: var(--font-serif);
+  font-size: 3.1rem;
+  font-weight: 600;
+  line-height: 0.88;
+  float: left;
+  margin-right: 0.65rem;
+  margin-top: 0.15rem;
+  color: #6B3E26;
+}
+
+.heritage-photo-grade {
+  filter: sepia(0.11) saturate(0.88) contrast(1.06) brightness(0.99);
+}
+
+/* Archival Leaflet Popup & Control Styling */
+.kyuc-leaflet-marker-wrap {
+  background: transparent;
+  border: 0;
+}
+
+.kyuc-leaflet-marker-wrap:hover span {
+  transform: scale(1.16);
+}
+
+.kyuc-leaflet-popup .leaflet-popup-content-wrapper {
+  background: #FFFDF9;
+  color: #231E1A;
+  border: 1px solid #D4C7B2;
+  border-radius: 2px;
+  padding: 0;
+  box-shadow: 0 10px 28px rgba(35, 30, 26, 0.22);
+  overflow: hidden;
+}
+
+.kyuc-leaflet-popup .leaflet-popup-content {
+  margin: 0;
+  width: 268px !important;
+  font-family: var(--font-sans);
+}
+
+.kyuc-leaflet-popup .leaflet-popup-tip {
+  background: #FFFDF9;
+  border: 1px solid #D4C7B2;
+}
+
+.kyuc-leaflet-popup .leaflet-popup-close-button {
+  color: #FAF7F2 !important;
+  background: rgba(35, 30, 26, 0.58) !important;
+  width: 24px !important;
+  height: 24px !important;
+  line-height: 22px !important;
+  top: 6px !important;
+  right: 6px !important;
+  border-radius: 9999px;
+  font-size: 16px !important;
+}
+
+.kyuc-popup-media {
+  width: 100%;
+  height: 112px;
+  background: #EFE8DA;
+  overflow: hidden;
+}
+
+.kyuc-popup-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.kyuc-popup-body {
+  padding: 10px 12px 11px;
+}
+
+.kyuc-popup-meta {
+  font-size: 10px;
+  font-weight: 600;
+  color: #9E2A2B;
+  letter-spacing: 0.02em;
+  margin: 0 0 3px;
+}
+
+.kyuc-popup-title {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.22;
+  color: #231E1A;
+  margin: 0 0 8px;
+}
+
+.kyuc-popup-address {
+  background: #FAF7F2;
+  border: 1px solid #E2DACB;
+  padding: 7px 9px;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: #4C4238;
+  margin-bottom: 6px;
+}
+
+.kyuc-popup-address-label {
+  font-weight: 600;
+  color: #231E1A;
+  margin-right: 4px;
+}
+
+.kyuc-popup-coords {
+  font-size: 10.5px;
+  color: #7A6E62;
+  font-variant-numeric: tabular-nums;
+  margin: 0 0 10px;
+}
+
+.kyuc-popup-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.kyuc-popup-btn-primary {
+  width: 100%;
+  background: #6B3E26;
+  color: #FAF7F2;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 8px 10px;
+  border: 0;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 150ms ease;
+}
+
+.kyuc-popup-btn-primary:hover {
+  background: #55301D;
+}
+
+.kyuc-popup-btn-link {
+  width: 100%;
+  background: #FAF7F2;
+  color: #6B3E26;
+  border: 1px solid #D4C7B2;
+  font-size: 11.5px;
+  font-weight: 500;
+  padding: 6px 10px;
+  text-align: center;
+  text-decoration: none;
+  display: block;
+  transition: border-color 150ms ease;
+}
+
+.kyuc-popup-btn-link:hover {
+  border-color: #6B3E26;
+}
+
+.leaflet-control-zoom a {
+  background-color: #FFFDF9 !important;
+  color: #231E1A !important;
+  border-color: #D4C7B2 !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background-color: #EFE8DA !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(250, 247, 242, 0.85) !important;
+  color: #635950 !important;
+  font-size: 9px !important;
+}
+
+.leaflet-control-scale-line {
+  background: rgba(250, 247, 242, 0.9) !important;
+  border-color: #6B3E26 !important;
+  color: #231E1A !important;
+  font-size: 9.5px !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

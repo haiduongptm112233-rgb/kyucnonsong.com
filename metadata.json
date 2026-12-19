@@ -1,0 +1,8 @@
+{
+  "name": "Dấu Ấn Thời Gian — Du lịch Ký ức Lịch sử",
+  "description": "Cẩm nang di sản và du lịch ký ức lịch sử (Dark Tourism) trang trọng, giàu tính nhân văn về các di tích Việt Nam và thế giới.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
