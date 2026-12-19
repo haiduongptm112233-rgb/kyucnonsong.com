@@ -101,10 +101,10 @@ export function ResourceArchiveModal({
         aria-modal="true"
         aria-labelledby="archive-modal-title"
         data-testid="resource-archive-modal"
-        className="bg-[#FFFDF9] border border-[#DCD3C4] w-full max-w-4xl max-h-[90vh] flex flex-col shadow-xl"
+        className="bg-[#FFFDF9] border border-[#DCD3C4] w-full max-w-4xl max-h-[90vh] max-h-[90dvh] flex flex-col overflow-hidden shadow-xl"
       >
         {/* Header */}
-        <div className="px-5 sm:px-8 pt-5 pb-4 border-b border-[#DCD3C4] bg-[#FAF7F2] flex items-start justify-between gap-4">
+        <div className="shrink-0 px-4 sm:px-8 pt-4 sm:pt-5 pb-3.5 sm:pb-4 border-b border-[#DCD3C4] bg-[#FAF7F2] flex items-start justify-between gap-4">
           <div>
             <p className="text-xs font-medium text-[#9E2A2B] inline-flex items-center gap-1.5">
               <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
@@ -147,7 +147,7 @@ export function ResourceArchiveModal({
         </div>
 
         {/* Filter Bar */}
-        <div className="px-5 sm:px-8 py-3.5 border-b border-[#DCD3C4] bg-[#F5F0E6] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div className="shrink-0 px-4 sm:px-8 py-3 border-b border-[#DCD3C4] bg-[#F5F0E6] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div role="group" aria-label="Lọc tư liệu theo vùng miền" className="flex flex-wrap items-center gap-1.5">
             {ZONE_OPTIONS.map((opt) => {
               const isSelected = zone === opt.id;
@@ -186,7 +186,7 @@ export function ResourceArchiveModal({
         </div>
 
         {/* Scrollable Resource List */}
-        <div className="flex-1 overflow-y-auto px-5 sm:px-8 py-4 divide-y divide-[#E6DEC8]">
+        <div className="flex-1 min-h-0 overflow-y-auto px-4 sm:px-8 py-4 divide-y divide-[#E6DEC8]">
           {filteredSites.length === 0 ? (
             <p className="py-10 text-center text-sm text-[#635950]">
               Không tìm thấy tư liệu phù hợp với từ khóa hiện tại.
@@ -245,7 +245,7 @@ export function ResourceArchiveModal({
         </div>
 
         {/* Footer */}
-        <div className="px-5 sm:px-8 py-4 border-t border-[#DCD3C4] bg-[#FAF7F2] flex flex-wrap items-center justify-between gap-4">
+        <div className="shrink-0 px-4 sm:px-8 py-3.5 sm:py-4 border-t border-[#DCD3C4] bg-[#FAF7F2] flex flex-wrap items-center justify-between gap-3 sm:gap-4">
           <p className="text-xs text-[#635950] italic">
             Lượt truy cập hiện được lưu cục bộ trên trình duyệt này (chưa bật đồng bộ đám mây).
           </p>

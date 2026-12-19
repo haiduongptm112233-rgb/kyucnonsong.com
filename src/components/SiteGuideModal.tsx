@@ -66,10 +66,10 @@ export function SiteGuideModal({ site, onClose, onWriteReflection }: SiteGuideMo
         role="dialog"
         aria-modal="true"
         aria-labelledby="modal-site-title"
-        className="bg-[#FFFDF9] border border-[#DCD3C4] w-full max-w-4xl max-h-[90vh] flex flex-col shadow-xl"
+        className="bg-[#FFFDF9] border border-[#DCD3C4] w-full max-w-4xl max-h-[90vh] max-h-[90dvh] flex flex-col overflow-hidden shadow-xl"
       >
         {/* Modal Header */}
-        <div className="px-5 sm:px-8 pt-5 pb-4 border-b border-[#DCD3C4] flex items-start justify-between gap-4 bg-[#FAF7F2]">
+        <div className="shrink-0 px-4 sm:px-8 pt-4 sm:pt-5 pb-3.5 sm:pb-4 border-b border-[#DCD3C4] flex items-start justify-between gap-4 bg-[#FAF7F2]">
           <div>
             <p className="text-xs font-medium text-[#9E2A2B]">
               Cẩm nang di tích · {site.categoryLabel}
@@ -101,7 +101,7 @@ export function SiteGuideModal({ site, onClose, onWriteReflection }: SiteGuideMo
         <div
           role="tablist"
           aria-label="Các mục cẩm nang tham quan"
-          className="px-5 sm:px-8 border-b border-[#DCD3C4] bg-[#F5F0E6] flex overflow-x-auto gap-1"
+          className="shrink-0 px-3 sm:px-8 border-b border-[#DCD3C4] bg-[#F5F0E6] flex flex-nowrap overflow-x-auto overscroll-x-contain gap-1"
         >
           {MODAL_TABS.map((tab) => {
             const isSelected = activeTab === tab.id;
@@ -127,7 +127,7 @@ export function SiteGuideModal({ site, onClose, onWriteReflection }: SiteGuideMo
         </div>
 
         {/* Scrollable Content Body */}
-        <div className="flex-1 overflow-y-auto px-5 sm:px-8 py-6">
+        <div className="flex-1 min-h-0 overflow-y-auto px-4 sm:px-8 py-5 sm:py-6">
           {activeTab === 'story' && (
             <div
               role="tabpanel"
@@ -314,7 +314,7 @@ export function SiteGuideModal({ site, onClose, onWriteReflection }: SiteGuideMo
         </div>
 
         {/* Modal Footer */}
-        <div className="px-5 sm:px-8 py-4 border-t border-[#DCD3C4] bg-[#FAF7F2] flex flex-wrap items-center justify-between gap-4">
+        <div className="shrink-0 px-4 sm:px-8 py-3.5 sm:py-4 border-t border-[#DCD3C4] bg-[#FAF7F2] flex flex-wrap items-center justify-between gap-3 sm:gap-4">
           <p className="text-xs text-[#5C5248] italic">
             Thông tin giờ mở cửa và giá vé mang tính tham khảo, có thể thay đổi theo mùa hoặc dịp lễ.
           </p>
